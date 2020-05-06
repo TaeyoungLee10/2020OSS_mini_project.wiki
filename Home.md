@@ -7,6 +7,7 @@ Welcome to the 2020OSS_mini_project wiki!
 > 2020/04/28~2020/05/05 
 >	> + 소유자 repository (임형빈 학우님 repository): https://github.com/lhb0927/2020OSS_miniproject.git
 >	> + contributor repository (이태영 학우님 repository): https://github.com/TaeyoungLee10/2020OSS_miniproject.git
+
 > 2020/05/05~(진행중)
 >	> + 소유자 repository (이태영 학우님 repository): https://github.com/TaeyoungLee10/2020OSS_mini_project.git
 >	> + contributor repository (임형빈 학우님 repository): https://github.com/lhb0927/2020OSS_mini_project.git
@@ -53,9 +54,10 @@ Welcome to the 2020OSS_mini_project wiki!
 * manager.h에서 정의된 함수 구현
 ***
 5. 추가 기능 구현
-*product.c : addmenu 및 updatemenu 함수에 사이즈(S, M, L) 입력을 검사하는 코드 구현
+* product.c : addmenu 및 updatemenu 함수에 사이즈(S, M, L) 입력을 검사하는 코드 구현
 >    + 작성: 이태영
 >    + 기간: 2020/05/05
-*product.c: addmenu 및 updatemenu 함수에 타입(ICE/HOT) 입력을 검사하는 코드 구현
+
+* product.c: addmenu 및 updatemenu 함수에 타입(ICE/HOT) 입력을 검사하는 코드 구현
 >    + 작성: 임형빈
 >    + 기간: 2020/05/06
