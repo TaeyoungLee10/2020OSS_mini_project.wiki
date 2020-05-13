@@ -65,9 +65,9 @@ Welcome to the 2020OSS_mini_project wiki!
 ***
 **5. 추가 기능 구현**
 * product.c : addmenu 및 updatemenu 함수에 사이즈(S, M, L) 입력을 검사하는 코드 구현
->    + 작성자: 이태영
->    + 기간: 2020/05/05
+    + 작성자: 이태영
+    + 기간: 2020/05/05
 
 * product.c: addmenu 및 updatemenu 함수에 타입(ICE/HOT) 입력을 검사하는 코드 구현
->    + 작성자: 임형빈
->    + 기간: 2020/05/06
+    + 작성자: 임형빈
+    + 기간: 2020/05/06
