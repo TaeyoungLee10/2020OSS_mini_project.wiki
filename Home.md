@@ -1,8 +1,12 @@
 Welcome to the 2020OSS_mini_project wiki!
 ### Introduction
 * 프로그램 이름: 카페 메뉴 관리 프로그램
-* 프로그램 설명: 카페 메뉴 관리를 위한 CRUD 프로그램을 개발중입니다.
+* 프로그램 설명: 카페 메뉴 관리를 위한 CRUD 프로그램을 개발했습니다.
 * 주제: CRUD 프로그램의 일종으로 카페 메뉴를 관리를 새롭게 등록하고, 조회하고, 수정하고, 삭제하는 프로그램입니다. 추가적으로 등록된 메뉴들을 저장하고, 불러오고, 감색하는 기능까지 포함합니다. 검색기능으로는 이름, 가격, 사이즈, 타입 등의 4가지 기능을 포함하고 있습니다. 
+
+### Team members
+* 임형빈
+* 이태영
 
 ### Repository sharing
 > 2020/04/28~2020/05/05 
@@ -13,9 +17,6 @@ Welcome to the 2020OSS_mini_project wiki!
 >	> + 소유자 repository (이태영 학우님 repository): https://github.com/TaeyoungLee10/2020OSS_mini_project.git
 >	> + contributor repository (임형빈 학우님 repository): https://github.com/lhb0927/2020OSS_mini_project.git
 
-### Team members
-* 임형빈
-* 이태영
 ***
 1. hello.c & hello2.c
 * hello.c : 임형빈 학우님의 자기소개
