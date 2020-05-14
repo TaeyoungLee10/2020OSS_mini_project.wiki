@@ -34,13 +34,20 @@ Welcome to the 2020OSS_mini_project wiki!
     2. 메뉴 가격
     3. 사이즈 (S/M/L)
     4. 종류 (ICE/HOT)
-- void introduction() //프로그램에 대한 간단한 설명서를 출력해주는 함수
-- int cafemenu() //사용할 옵션을 선택하는 함수
-- int addmenu(MENU *t) //새로운 메뉴를 등록하는 함수
-- void readmenu(MENU t) //메뉴를 조회하는 함수
-- void listmenu(MENU *t[], int count) //메뉴 리스트를 보여주는 함수
-- int updatemenu(MENU *t) //메뉴를 수정하는 함수
-- int select_data_no(MENU *t[], int count) //메뉴 리스트에서 특정 메뉴를 택하는 함수
+- void introduction()
+    + 프로그램에 대한 간단한 설명서를 출력해주는 함수
+- int cafemenu()
+    + 사용할 옵션을 선택하는 함수
+- int addmenu(MENU *t)
+    + 새로운 메뉴를 등록하는 함수
+- void readmenu(MENU t)
+    + 메뉴를 조회하는 함수
+- void listmenu(MENU *t[], int count)
+    + 메뉴 리스트를 보여주는 함수
+- int updatemenu(MENU *t)
+    + 메뉴를 수정하는 함수
+- int select_data_no(MENU *t[], int count)
+    + 메뉴 리스트에서 특정 메뉴를 택하는 함수
 ***
 **3. product.c**
 * 작성자: 이태영
@@ -51,12 +58,18 @@ Welcome to the 2020OSS_mini_project wiki!
 * 작성자: 임형빈
 * 개발일정: 2020/04/29~2020/05/06
 * 저장, 불러오기, 검색 등 추가적인 함수 기능들을 프로토타입으로 정의
-- int loadData(MENU *t[]) //저장된 파일을 불러오는 함수
-- void saveData(MENU *t[], int count) //파일을 저장하는 함수
-- void searchMenu(MENU *t[], int count) //원하는 메뉴검색(이름)
-- void searchPrice(MENU *t[], int count) //원하는 메뉴검색(가격)
-- void searchSize(MENU *t[], int count) //원하는 메뉴검색(크기)
-- void searchType(MENU *t[], int count) //원하는 메뉴검색(타입)
+- int loadData(MENU *t[])
+    + 저장된 파일을 불러오는 함수
+- void saveData(MENU *t[], int count)
+    + 파일을 저장하는 함수
+- void searchMenu(MENU *t[], int count)
+    + 원하는 메뉴검색(이름)
+- void searchPrice(MENU *t[], int count)
+    + 원하는 메뉴검색(가격)
+- void searchSize(MENU *t[], int count)
+    + 원하는 메뉴검색(크기)
+- void searchType(MENU *t[], int count)
+    + 원하는 메뉴검색(타입)
 ***
 **4. manager.c**
 * 작성자: 임형빈
