@@ -71,3 +71,9 @@ Welcome to the 2020OSS_mini_project wiki!
 * product.c: addmenu 및 updatemenu 함수에 타입(ICE/HOT) 입력을 검사하는 코드 구현
     + 작성자: 임형빈
     + 기간: 2020/05/06
+***
+**6. 최종 개발일정 정리**
+* ~4/30 : 개발 repository 생성 및 함수 프로토타입 구현
+* ~5/07 : 함수 구현 및 테스트 진행 (CRUD 및 file load/save함수)
+* ~5/14 : 나머지 함수 (search) 구현 및 테스트 진행
+* ~5/14 : 오류 픽스 및 예외처리 수정
